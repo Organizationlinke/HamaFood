@@ -21,6 +21,7 @@ import 'screens/settings_screen.dart';
 import 'screens/users_screen.dart';
 import 'screens/permissions_screen.dart';
 import 'screens/trash_screen.dart';
+import 'screens/cleaning_screen.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -191,6 +192,9 @@ class _HamaWorkAppState extends ConsumerState<HamaWorkApp>
           path: '/trash',
           builder: (_, __) => const TrashScreen(),
         ),
+        GoRoute(path: '/cleaning', builder: (_, __) => const CleaningScreen()),
+        GoRoute(path: '/cleaning/report/:id', builder: (_, s) => CleaningReportScreen(reportId: s.pathParameters['id']!)),
+        GoRoute(path: '/cleaning/admin', builder: (_, __) => const CleaningAdminScreen()),
       ],
     );
 

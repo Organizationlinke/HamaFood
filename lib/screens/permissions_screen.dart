@@ -29,6 +29,9 @@ const permissionCatalog = <String, String>{
   'users.reset_password': 'Reset user passwords',
   'permissions.manage': 'Manage permissions',
   'profile.edit': 'Edit own profile',
+  'cleaning.view': 'View cleaning reports',
+  'cleaning.manage_items': 'Manage cleaning locations and checklist items',
+  'cleaning.edit_report': 'Create and edit daily cleaning reports',
 };
 
 const gmOnlyPermissions = <String>{

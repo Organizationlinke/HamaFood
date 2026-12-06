@@ -279,6 +279,7 @@ class _AppScaffoldState extends ConsumerState<AppScaffold> {
                       Icons.dashboard_rounded,
                       '/',
                     ),
+                    _nav(context, 'Cleaning & Handover', Icons.cleaning_services_rounded, '/cleaning'),
                     _nav(
                       context,
                       'My Tasks',
